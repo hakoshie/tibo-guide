@@ -1,5 +1,10 @@
 # 出典・調査範囲
 
+## 2026-11-30 アイテムの重ね持ち
+
+- [効果の発動条件と所持数の計算](https://tibo.dog/assets/sim-CIRjlckB.js)
+- [アイテムの効果量と説明](https://tibo.dog/assets/i18n-en-content-BjplyOJA.js)
+
 ## 2026-11-15 能力値の更新
 
 - https://tibo.dog/
